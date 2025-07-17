@@ -16,8 +16,9 @@ Setup is done, ready for Presenter to give presentation.
 * What is on GB's display is what is being recorded.
 
 #### Optional:
-1. Analog audio plugged into GB's audio in will be saved as a separate track from the mic.  Default post production is to mix the two, but one can be disabled if it is really bad.
-1. Ethernet to a laptop running voctogui.py mixer control console.   Allows changing the PnP composition or selecting additional cameras. 
+* Analog audio plugged into GB's audio in will be saved as a separate track from the mic.  Default post production is to mix the two, but one can be disabled if it is really bad.
+* Ethernet:
+1. Laptop running voctogui.py mixer control console.   Allows changing the PnP composition or selecting additional cameras. 
 1. Remote AV sources: More cameras and or digital audio can be sent to the mixer.
 1. Stream to youtube or other streaming service(s).
 
