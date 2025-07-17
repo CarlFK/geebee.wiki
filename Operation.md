@@ -1,12 +1,13 @@
 GB - Grabber Box - All in one Tech Talk recording appliance. 
 
 #### Setup:
-1. Put GB close to the presenter without being in the way. 
 1. Plug in power.
 1. Connect presenter's laptop to GB HDMI in.
 1. Connect GB HDMI out to projector.
 
 Setup is done, ready for Presenter to give presentation. 
+
+* Put GB close to the presenter without being in the way.  Even if you don't care about camera framing, you want the mic close.
 
 * You should see the laptop HDMI on the projector and GB's display with camera PnP.
 
