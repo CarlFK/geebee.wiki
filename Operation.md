@@ -20,7 +20,3 @@ Setup is done, ready for Presenter to give presentation.
 1. Remote AV sources: More cameras and or digital audio can be sent to the mixer.
 1. Stream to youtube or other streaming service(s).
 
-More pages:
-
-### Tech details
-* [[Boot_Sequence]]
