@@ -10,4 +10,4 @@ Optional:
 1. Microphone - USB audio or analog plugged into Capture Card
 
 Extra:
-1. Tang Nano 20k running HDMI color bar and tone generator FPGA bitstream.   https://www.amazon.com/Sipeed-Development-Board-Player-Welding/dp/B0C5QGKCDD
+1. Tang Nano 20k running HDMI color bar and tone generator FPGA bitstream.   https://www.amazon.com/Sipeed-Development-Board-Player-Welding/dp/B0C5QGKCDD  https://wiki.sipeed.com/hardware/en/tang/tang-nano-20k/nano-20k.html
