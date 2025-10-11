@@ -7,6 +7,7 @@
 Optional:
 1. USB Hub
 1. USB Eathernet
-1. Microphone 
-1. Tang Nano 20k running STE's HDMI color bar and tone generator FPGA bitstream. 
+1. Microphone - USB audio or analog plugged into Capture Card
 
+Extra:
+1. Tang Nano 20k running HDMI color bar and tone generator FPGA bitstream.   https://www.amazon.com/Sipeed-Development-Board-Player-Welding/dp/B0C5QGKCDD
