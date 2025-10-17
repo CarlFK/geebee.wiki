@@ -1,9 +1,18 @@
 Dave git help
 
 ansible/usbinst:
+These are the 3 changes made to the Make-a-usb-installer-stick:
 1. branch cleanup/usbins_config2 - move default vars to mk_usb_installer.cfg
 2. use fatresize --info to speed up dd->usb stick by writing less data.
 3. create make_me.sh - documents what is on the usb stick
+
+These are branches that sound relevant:
+*   ansible/usbinst - IGNORE - copy of showIP branch - real showIP branch is fine.
+*   cleanup/usbconf
+*   cleanup/usbins_config
+*   cleanup/usbins_config2
+*   feature/usb_inst_conf
+*   origin/usb-ci-v1 - IGNORE - ivodd trying to make it work in CI
 
 more branches I care about:
 lc4me - Late Command for Me.  I prolly want this.
