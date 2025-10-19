@@ -8,7 +8,7 @@ These are the 3 changes made to the Make-a-usb-installer-stick:
 
 These are branches that sound relevant:
 *   ansible/usbinst - IGNORE - copy of showIP branch - real showIP branch is fine.
-*   cleanup/usbconf
+*   cleanup/usbconf - HEAD -> cleanup/usbconf, ansible-feature/rsync_cwd) - same commits (all rsync related) in both branches, submitted MR https://salsa.debian.org/debconf-video-team/ansible/-/merge_requests/486 - I don't see any usbconf or usb-installer related commits here. 
 *   cleanup/usbins_config
 *   cleanup/usbins_config2
 *   feature/usb_inst_conf
