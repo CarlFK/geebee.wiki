@@ -9,7 +9,7 @@ These are the 3 changes made to the Make-a-usb-installer-stick:
 These are branches that sound relevant:
 *   ansible/usbinst - IGNORE - copy of showIP branch - real showIP branch is fine.
 *   cleanup/usbconf - HEAD -> cleanup/usbconf, ansible-feature/rsync_cwd) - same commits (all rsync related) in both branches, submitted MR https://salsa.debian.org/debconf-video-team/ansible/-/merge_requests/486 - I don't see any usbconf or usb-installer related commits here. 
-*   cleanup/usbins_config
+*   cleanup/usbins_config - 3 commits: merge, remove python3-software-properties (someone else did too) and the thing I want: `split config vars into .cfg file.`  which is likely was done more than once.
 *   cleanup/usbins_config2
 *   feature/usb_inst_conf
 *   origin/usb-ci-v1 - IGNORE - ivodd trying to make it work in CI
