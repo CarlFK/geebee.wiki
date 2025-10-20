@@ -1,13 +1,14 @@
 Dave git help
 
 ansible/usbinst:
-These are the 3 changes made to the Make-a-usb-installer-stick:
+These are the 4 changes made to the Make-a-usb-installer-stick:
 1. branch cleanup/usbins_config2 - move default vars to mk_usb_installer.cfg
 2. use fatresize --info to speed up dd->usb stick by writing less data.
 3. create make_me.sh - documents what is on the usb stick
+4. update to trixie (needs preseed.cfg on salsa update)
 
 These are branches that sound relevant:
-*   cleanup/usbins_config2 - one commit  bf0c9f43b1560a7817fe9d7621ceef7328881be1, does all 3 things (split, fatresize, make_me.sh)
+*   cleanup/usbins_config2 - one commit  bf0c9f43b1560a7817fe9d7621ceef7328881be1, does all 4 things (split, fatresize, make_me.sh, trixie)
 
 *   cleanup/usbins_config - 3 commits: merge, remove python3-software-properties (someone else did too) and the thing I want: `split config vars into .cfg file.`  which is also done in cleanup/usbins_config2 (see above)
 
