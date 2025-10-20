@@ -1,5 +1,8 @@
 ansible/usbinst:
 These are the 5 changes made to the Make-a-usb-installer-stick:
+mega 5: mk_usb_installer.cfg, fatresize, make_me.sh, trixie, {vars}
+
+
 1. move default vars to mk_usb_installer.cfg
 2. use fatresize --info to speed up dd->usb stick by writing less data. (if fatresize, else dd all)
 3. create make_me.sh - documents what is on the usb stick (source urls, APPENDS)
