@@ -1,5 +1,3 @@
-Dave git help
-
 ansible/usbinst:
 These are the 4 changes made to the Make-a-usb-installer-stick:
 1. move default vars to mk_usb_installer.cfg
