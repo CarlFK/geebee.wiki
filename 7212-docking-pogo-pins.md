@@ -27,5 +27,7 @@ B: active hub.  a few usb ports, ethernet port. I think this is just the above w
 
 
 the little barrel jack:
+* Not this (only 2 of 3) https://www.digikey.com/short/7b9v57d3 
+* but the size seems good: Power Barrel Connector Jack 1.10mm ID (0.043"), 2.90mm OD (0.114")  
 
 <img width="300"  alt="image" src="https://github.com/user-attachments/assets/95b7e484-5a27-4f6e-8677-051cda636fc8" />
