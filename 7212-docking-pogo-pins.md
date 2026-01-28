@@ -24,3 +24,8 @@ Plan A:
 3. power out: for Ste's Tang color bar generator. 
 
 B: active hub.  a few usb ports, ethernet port. I think this is just the above with a dongle.  a dongle is probably the way to go.
+
+
+the little barrel jack:
+
+<img width="300"  alt="image" src="https://github.com/user-attachments/assets/95b7e484-5a27-4f6e-8677-051cda636fc8" />
