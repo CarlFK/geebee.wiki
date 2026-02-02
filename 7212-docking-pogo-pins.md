@@ -1,3 +1,5 @@
+
+
 "Designed with Dell Rugged universal pogo-pin docking interface"
 https://media.howard.com/CNET/USER_MANUAL/CB90F491-6ADD-4C04-A639-686C8CB09EC6.pdf
 
@@ -31,3 +33,5 @@ the little barrel jack:
 * but the size seems good: Power Barrel Connector Jack 1.10mm ID (0.043"), 2.90mm OD (0.114")  
 
 <img width="300"  alt="image" src="https://github.com/user-attachments/assets/95b7e484-5a27-4f6e-8677-051cda636fc8" />
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/b7979d45-fdb5-48e3-ac42-ad583ae42937" />
