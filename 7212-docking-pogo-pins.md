@@ -35,3 +35,6 @@ the little barrel jack:
 <img width="300"  alt="image" src="https://github.com/user-attachments/assets/95b7e484-5a27-4f6e-8677-051cda636fc8" />
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/b7979d45-fdb5-48e3-ac42-ad583ae42937" />
+DC-IN Cable LIV2
+P/N:1417-00FP000
+VSO 2020/01/13
