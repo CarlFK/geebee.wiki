@@ -1,3 +1,4 @@
+# Make an installer 
 Figure out the dev/sdX of your usb thumb drive.
 ```
 sudo apt install curl git pmount dcfldd syslinux-efi syslinux-common
@@ -5,12 +6,14 @@ git clone https://salsa.debian.org/carlfk-guest/ansible.git --branch geebeetest
 cd ansible/usbinst
 ./mk_usb_installer.sh /dev/sdX configs/geebee.cfg
 ```
+# Install
 You now have an installer on the usb stick that will 
  1. Install Debian (the d-i installer will prompt for target disk and password) 
  1. Install some of the Deb Conf Video team system 
  1. Install Voctomix V2 from the CCCs repo
  1. Install and enable a bunch of systemd scripts 
 
+# Boot
 Once it is done and rebooted, you should get a desktop with some console windows showing:
  1. htop cpu usage 
  1. disk usage
@@ -26,7 +29,7 @@ videoteam-voctocore.service should start core, with audio and video monitoring t
 ```
 vocto.cmds will flip though a bunch of layouts for the fun of it.  Only the last one is needed, plus some streaming setup which isn't very visible. 
 
-
+# Test
 ```
 videoteam@gbtest:~$ sudo systemctl restart videoteam-voctocore
 ```
