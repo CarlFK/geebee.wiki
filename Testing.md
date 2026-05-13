@@ -1,0 +1,42 @@
+Figure out the dev/sdX of your usb thumb drive.
+```
+sudo apt install curl git pmount dcfldd syslinux-efi syslinux-common
+git clone https://salsa.debian.org/carlfk-guest/ansible.git --branch geebeetest
+cd ansible/usbinst
+./mk_usb_installer.sh /dev/sdX configs/geebee.cfg
+```
+You now have an installer on the usb stick that will 
+ 1. Install Debian (the d-i installer will prompt for target disk and password) 
+ 1. Install some of the Deb Conf Video team system 
+ 1. Install Voctomix V2 from the CCCs repo
+ 1. Install and enable a bunch of systemd scripts 
+
+Once it is done and rebooted, you should get a desktop with some console windows showing:
+ 1. htop cpu usage 
+ 1. disk usage
+ 1. ip r - to see the current IP address (so you can ssh in, username: videoteam)
+ 1. ls /srv/...video/... to verify video is being saved.
+
+videoteam-voctocore.service should start core, with audio and video monitoring turned on so you see a window with the mix, hear audio on whatever gstreamer's autoaudiosink finds, and the thing that needs attention:
+
+```
+ # /etc/systemd/system/videoteam-voctocore-cmds.service
+ PartOf=videoteam-voctocore.service
+ ExecStart=/home/videoteam/voctomix-outcasts/voctocore-cmds.py -v --delay 2.5 -f /etc/voctomix/vocto.cmds
+```
+vocto.cmds will flip though a bunch of layouts for the fun of it.  Only the last one is needed, plus some streaming setup which isn't very visible. 
+
+
+```
+videoteam@gbtest:~$ sudo systemctl restart videoteam-voctocore
+```
+works: core restarts, cmds sends commands, you see the bunch of layouts.
+
+```
+videoteam@gbtest:~$ sudo systemctl stop videoteam-voctocore
+videoteam@gbtest:~$ sudo systemctl start videoteam-voctocore
+```
+fail: core stops, starts, you see the default layout and it doesn't change. 
+
+
+
