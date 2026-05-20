@@ -29,6 +29,10 @@ videoteam-voctocore.service should start core, with audio and video monitoring t
 ```
 vocto.cmds will flip though a bunch of layouts for the fun of it.  Only the last one is needed, plus some streaming setup which isn't very visible. 
 
+You should see this, 4 consoles showing stuff 
+and Voctomix's monitor showing color bars with a moving ball in the lower right.
+<img width="192" height="108" alt="image" src="https://github.com/user-attachments/assets/281c77c1-9225-4b0b-a566-1e8a9fd1152d" />
+
 # Test
 ```
 videoteam@gbtest:~$ sudo systemctl restart videoteam-voctocore
