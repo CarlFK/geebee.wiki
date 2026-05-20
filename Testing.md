@@ -20,7 +20,9 @@ Once it is done and rebooted, you should get a desktop with some console windows
  1. ip r - to see the current IP address (so you can ssh in, username: videoteam)
  1. ls /srv/...video/... to verify video is being saved.
 
-videoteam-voctocore.service should start core, with audio and video monitoring turned on so you see a window with the mix, hear audio on whatever gstreamer's autoaudiosink finds, and the thing that needs attention:
+videoteam-voctocore.service should start core, with video monitoring turned on so you see a window with the mix
+
+And the thing that needs attention:
 
 ```
  # /etc/systemd/system/videoteam-voctocore-cmds.service
@@ -29,8 +31,6 @@ videoteam-voctocore.service should start core, with audio and video monitoring t
 ```
 vocto.cmds will flip though a bunch of layouts for the fun of it.  Only the last one is needed, plus some streaming setup which isn't very visible. 
 
-You should see this, 4 consoles showing stuff 
-and Voctomix's monitor showing color bars with a moving ball in the lower right.
 <img width="192" height="108" alt="image" src="https://github.com/user-attachments/assets/281c77c1-9225-4b0b-a566-1e8a9fd1152d" />
 
 # Test
