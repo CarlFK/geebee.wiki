@@ -18,11 +18,11 @@ You now have an installer on the usb stick that will
 # Boot
 Once it is done and rebooted, you should get a desktop with some console windows showing:
  1. htop cpu usage 
- 1. disk usage
- 1. ip r - to see the current IP address (so you can ssh in, username: videoteam)
  1. ls /srv/...video/... to verify video is being saved.
+ 1. disk usage
+ 1. ip r - the current IP address so you can ssh in, username: videoteam
 
-videoteam-voctocore.service should start core, with video monitoring turned on so you see a window with the mix
+videoteam-voctocore.service should start core, with video monitoring turned on so you see a window with the mix.
 
 And the thing that needs attention:
 
