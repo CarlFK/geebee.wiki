@@ -1,11 +1,13 @@
 # Make an installer 
-Figure out the dev/sdX of your usb thumb drive.  It will be clobbered, so don't mess this up or you will be very sad.
+Figure out the dev/sdX of your usb thumb drive.  It will be __clobbered__, so don't mess this up or you will be very ****sad****.
 ```
 sudo apt install curl git pmount dcfldd syslinux-efi syslinux-common
 git clone https://salsa.debian.org/carlfk-guest/ansible.git --branch geebeetest
 cd ansible/usbinst
 ./mk_usb_installer.sh /dev/sdX configs/geebee.cfg
 ```
+You should see: `Please boot the target machine from the USB stick now.`  
+
 # Install
 You now have an installer on the usb stick that will 
  1. Install Debian (the d-i installer will prompt for target disk and password) 
@@ -33,17 +35,17 @@ vocto.cmds will flip though a bunch of layouts for the fun of it.  Only the last
 
 <img width="192" height="108" alt="image" src="https://github.com/user-attachments/assets/281c77c1-9225-4b0b-a566-1e8a9fd1152d" />
 
-# Test
+# Systemd weirdness: 
 ```
 videoteam@gbtest:~$ sudo systemctl restart videoteam-voctocore
 ```
-works: core restarts, cmds sends commands, you see the bunch of layouts.
+works: core restarts, cmds sends commands, you see the layout change a bunch of times.
 
 ```
 videoteam@gbtest:~$ sudo systemctl stop videoteam-voctocore
 videoteam@gbtest:~$ sudo systemctl start videoteam-voctocore
 ```
-fail: core stops, starts, you see the default layout and it doesn't change. 
+****Fail****: core stops, starts, you see the default layout and it ****doesn't change****. 
 
 
 
