@@ -47,5 +47,7 @@ videoteam@gbtest:~$ sudo systemctl start videoteam-voctocore
 ```
 ****Fail****: core stops, starts, you see the default layout and it ****doesn't change****. 
 
+I opened an issue to keep track of progress, but I'm not sure it helps.
+https://github.com/CarlFK/geebee/issues/6
 
 
