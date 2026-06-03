@@ -70,3 +70,14 @@ Jun 03 18:20:11 gbtest voctogui.py[1915]:     self.composites[command.composite]
 Jun 03 18:20:11 gbtest voctogui.py[1915]:     ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
 Jun 03 18:20:11 gbtest voctogui.py[1915]: KeyError: 'pip'
 ```
+
+ * `sudo systemctl disable videoteam-voctocore-cmds.service`
+ * `sudo reboot`
+ * Click Cut, no error.  (gui changes from cam (ball) to slides (vivid color bars).
+
+* voctocore-cmds:
+* ExecStart=/home/videoteam/voctomix-outcasts/voctocore-cmds.py -vvv --delay 2.5 \
+  -f /etc/voctomix/vocto.cmds --wait-for-core
+
+* https://github.com/CarlFK/voctomix-outcasts/blob/master/voctocore-cmds.py
+* https://veyepar.nextdayvideo.com/temp/geebee/blue/etc/voctomix/vocto.cmds
