@@ -51,3 +51,22 @@ I opened an issue to keep track of progress, but I'm not sure it helps.
 https://github.com/CarlFK/geebee/issues/6
 
 
+# voctogui KeyError pip:
+
+ * `sudo systemctl status videoteam-voctogui.service --no-pager -l`
+ * see:
+ * `Jun 03 18:11:28 gbtest voctogui.py[1915]:     INFO BlinderToolbarController: on_stream_status callback w/ status live >
+ * Click "Cut" 
+ * `sudo systemctl status videoteam-voctogui.service --no-pager -l`
+ * see:
+```
+Jun 03 18:20:11 gbtest voctogui.py[1915]:     INFO PreviewToolbarController: Changing new composite to 'fs(cam,slides)'
+Jun 03 18:20:11 gbtest voctogui.py[1915]: Traceback (most recent call last):
+Jun 03 18:20:11 gbtest voctogui.py[1915]:   File "/opt/voctomix2/release/voctogui/lib/toolbar/mix.py", line 50, in on_btn_clicked
+Jun 03 18:20:11 gbtest voctogui.py[1915]:     self.preview_controller.set_command(output,False)
+Jun 03 18:20:11 gbtest voctogui.py[1915]:     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+Jun 03 18:20:11 gbtest voctogui.py[1915]:   File "/opt/voctomix2/release/voctogui/lib/toolbar/preview.py", line 160, in set_command
+Jun 03 18:20:11 gbtest voctogui.py[1915]:     self.composites[command.composite]['button'].set_active(True)
+Jun 03 18:20:11 gbtest voctogui.py[1915]:     ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+Jun 03 18:20:11 gbtest voctogui.py[1915]: KeyError: 'pip'
+```
