@@ -1,7 +1,7 @@
 # Make an installer 
 Figure out the dev/sdX of your usb thumb drive.  It will be __clobbered__, so don't mess this up or you will be very ****sad****.
 ```
-sudo apt install curl git pmount dcfldd syslinux-efi syslinux-common
+sudo apt install curl git pmount syslinux-efi syslinux-common
 git clone https://salsa.debian.org/carlfk-guest/ansible.git --branch geebeetest
 cd ansible/usbinst
 ./mk_usb_installer.sh /dev/sdX configs/geebee.cfg
