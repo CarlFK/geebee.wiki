@@ -16,6 +16,7 @@ You now have an installer on the usb stick that will:
  1. Install some of the DebConf Video team system 
  1. Install Voctomix V2 from the CCCs repo
  1. Install and enable a bunch of systemd scripts 
+ 1. Not install [SideDoor](https://github.com/CarlFK/geebee/tree/main/ansible/roles/sidedoor), so no ssh tunnel.   See [ansible-firstboot.sh](https://veyepar.nextdayvideo.com/scripts/ansible-firstboot.sh) `ansible-playbook ... --skip-tags sidedoor`
 
 # Boot
 Once it is done and rebooted, you should get a desktop with some console windows showing:
