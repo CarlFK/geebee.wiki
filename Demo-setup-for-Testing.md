@@ -95,7 +95,8 @@ Escape character is '^]'.
 transition pip(cam,slides)
 composite pip(cam,slides)
 ```
-* click Cut, same gui error.
+* gui and core monitor change to pip. 
+* im gui, click Cut.  no change, same gui error.
 
 
 
