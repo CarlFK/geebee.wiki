@@ -27,7 +27,7 @@ Once it is done and rebooted, you should get a desktop with some console windows
 
 videoteam-voctocore.service should start core, with video monitoring turned on so you see a window with the mix.
 
-And the thing that needs attention:
+And the the layouts will change a whole bunch to make it obvious this is working: 
 
 ```
  # /etc/systemd/system/videoteam-voctocore-cmds.service
@@ -37,6 +37,11 @@ And the thing that needs attention:
 vocto.cmds will flip though a bunch of layouts for the fun of it.  Only the last one is needed, plus some streaming setup which isn't very visible. 
 
 <img width="192" height="108" alt="image" src="https://github.com/user-attachments/assets/281c77c1-9225-4b0b-a566-1e8a9fd1152d" />
+
+
+***
+
+The things that need attention:
 
 # Systemd weirdness: 
 ```
@@ -50,11 +55,12 @@ videoteam@gbtest:~$ sudo systemctl start videoteam-voctocore
 ```
 ****Fail****: core stops, starts, you see the default layout and it ****doesn't change****. 
 
-I opened an issue to keep track of progress, but I'm not sure it helps.
-https://github.com/CarlFK/geebee/issues/6
+Issue:  https://github.com/CarlFK/geebee/issues/6
 
 
 # voctogui KeyError pip:
+
+Issue: https://github.com/voc/voctomix/issues/393
 
  * `sudo systemctl status videoteam-voctogui.service --no-pager -l`
  * see:
