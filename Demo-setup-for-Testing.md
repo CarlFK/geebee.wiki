@@ -1,5 +1,5 @@
 # Make an installer 
-Figure out the dev/sdX of your usb thumb drive.  It will be __clobbered__, so don't mess this up or you will be very ****sad****.
+Figure out the dev/sdX of your usb thumb drive.  
 ```
 sudo apt install curl git pmount syslinux-efi syslinux-common
 git clone https://salsa.debian.org/carlfk-guest/ansible.git --branch geebeetest
@@ -9,9 +9,9 @@ cd ansible/usbinst
 You should see: `Please boot the target machine from the USB stick now.`  
 
 # Install
-You now have an installer on the usb stick that will 
+You now have an installer on the usb stick that will:
  1. Install Debian (the d-i installer will prompt for target disk and password) 
- 1. Install some of the Deb Conf Video team system 
+ 1. Install some of the DebConf Video team system 
  1. Install Voctomix V2 from the CCCs repo
  1. Install and enable a bunch of systemd scripts 
 
