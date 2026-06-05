@@ -1,3 +1,5 @@
+Summary: make a usb stick, use it to install OS/vocto on a box, poke at issues.
+
 # Make an installer 
 Figure out the dev/sdX of your usb thumb drive.  
 ```
