@@ -81,3 +81,22 @@ Jun 03 18:20:11 gbtest voctogui.py[1915]: KeyError: 'pip'
 
 * https://github.com/CarlFK/voctomix-outcasts/blob/master/voctocore-cmds.py
 * https://veyepar.nextdayvideo.com/temp/geebee/blue/etc/voctomix/vocto.cmds
+
+The above reproduces the error with my automated setup, minimal human touching.
+
+This also demos it:
+* Using the core and gui ini files: https://veyepar.nextdayvideo.com/temp/geebee/blue/etc/voctomix/
+* start core, start gui
+```
+videoteam@gbtest:~$ telnet localhost 9999
+Trying ::1...
+Connected to localhost.
+Escape character is '^]'.
+transition pip(cam,slides)
+composite pip(cam,slides)
+```
+* click Cut, same gui error.
+
+
+
+
