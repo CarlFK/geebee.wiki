@@ -1,4 +1,7 @@
 Summary: make a usb stick, use it to install Debian and Voctomix with configs.
+
+Note: This does not setup camera and microphone, which is surprising given that is the point of this project.  Adding camera and microphone is done in the next step: [[Adding Camera and Microphone]]
+
 # Make an Installer 
 (This is about the same as [DebConf Video usb](https://debconf-video-team.pages.debian.net/ansible/usb_install/usb_quick_start.html) and  [GeeBee Testing](Demo-setup-for-Testing) )
 
@@ -40,3 +43,5 @@ vocto.cmds will flip though a bunch of layouts for the fun of it.  Only the last
 <img width="192" height="108" alt="image" src="https://github.com/user-attachments/assets/281c77c1-9225-4b0b-a566-1e8a9fd1152d" />
 
 VoctoGui starts.  because it is handy for testing, but not for production use in the simple default case.  
+
+Once you have confirmed the base install is working, do the next step: [[Adding Camera and Microphone]]
