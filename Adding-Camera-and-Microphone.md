@@ -7,7 +7,6 @@ The quick way is to edit '/etc/voctomix/voctocore.ini' and change the 2 sets of 
 If you are setting up the Dell 7212 tablet with a Warrky HDMI capture device:
 
 ```
-[source.cam]
 video_source=libcamerasrc ! videoscale ! videoconvert
 audio_source=alsasrc device=hw:PCH provide-clock=false slave-method=re-timestamp
 
