@@ -1,10 +1,11 @@
-Summary: make a usb stick, use it to install OS/vocto on a box, poke at issues.
-
+Summary: make a usb stick, use it to install Debian and Voctomix with configs.
 # Make an Installer 
+This is about the same as https://debconf-video-team.pages.debian.net/ansible/usb_install/usb_quick_start.html
+
 Figure out the dev/sdX of your usb thumb drive.  
 ```
 sudo apt install curl git pmount syslinux-efi syslinux-common
-git clone https://salsa.debian.org/carlfk-guest/ansible.git --branch geebeetest
+git clone https://salsa.debian.org/carlfk-guest/ansible.git  
 cd ansible/usbinst
 ./mk_usb_installer.sh /dev/sdX configs/geebee.cfg
 ```
