@@ -1,6 +1,16 @@
+<details>
+<summary>
 Summary: make a usb stick, use it to install Debian and Voctomix with configs.
-
+</summary>
 Note: This does not setup camera and microphone, which is surprising given that is the point of this project.  Adding camera and microphone is done in the next step: [[Adding Camera and Microphone]]
+
+These instructions are for setting up a dedicated machine. This is advisable for production, but you can use your personal machine too.
+
+The problem with using a personal machine is reliability.  Like any application, there is chance something you do will cause problems with other things.   
+
+
+</details>
+
 
 # Make an Installer 
 (This is about the same as [DebConf Video usb](https://debconf-video-team.pages.debian.net/ansible/usb_install/usb_quick_start.html) and  [GeeBee Testing](Demo-setup-for-Testing) )
