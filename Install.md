@@ -1,6 +1,6 @@
 Summary: make a usb stick, use it to install Debian and Voctomix with configs.
 # Make an Installer 
-This is about the same as https://debconf-video-team.pages.debian.net/ansible/usb_install/usb_quick_start.html
+(This is about the same as [DebConf Video usb](https://debconf-video-team.pages.debian.net/ansible/usb_install/usb_quick_start.html) and  [GeeBee Testing](Demo-setup-for-Testing) )
 
 Figure out the dev/sdX of your usb thumb drive.  
 ```
