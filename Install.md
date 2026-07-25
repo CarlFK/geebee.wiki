@@ -1,14 +1,13 @@
 <details>
 <summary>
-Summary: make a usb stick, use it to install Debian and Voctomix with configs.
+Summary: make a usb stick, use it to install Debian and Voctomix with configs. (click here for more stuff.)
 </summary>
+
 Note: This does not setup camera and microphone, which is surprising given that is the point of this project.  Adding camera and microphone is done in the next step: [[Adding Camera and Microphone]]
 
 These instructions are for setting up a dedicated machine. This is advisable for production, but you can use your personal machine too.
 
-The problem with using a personal machine is reliability.  Like any application, there is chance something you do will cause problems with other things.   
-
-
+The problem with using a personal machine is reliability.   Like any application, there is chance something you do will cause problems with other things.  You might delay an event "just a few more minutes while I downgrade a package."  or maybe you get a new laptop that does not have USB-A.  *shrug*  Use your good judgement. 
 </details>
 
 
