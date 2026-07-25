@@ -17,9 +17,9 @@ You now have an installer on the usb stick that will:
  1. Install some of the DebConf Video team system 
  1. Install Voctomix V2 from the CCCs repo
  1. Install and enable a bunch of systemd scripts 
- 1. Not install [SideDoor](https://github.com/CarlFK/geebee/tree/main/ansible/roles/sidedoor), so no ssh tunnel.   See [ansible-firstboot.sh](https://veyepar.nextdayvideo.com/scripts/ansible-firstboot.sh) `ansible-playbook ... --skip-tags sidedoor`
 
-# Boot
+
+# Run
 Once it is done and rebooted, you should get a desktop with some console windows showing:
  1. htop cpu usage 
  1. ls /srv/...video/... to verify video is being saved.
@@ -38,3 +38,5 @@ And the the layouts will change a whole bunch to make it obvious this is working
 vocto.cmds will flip though a bunch of layouts for the fun of it.  Only the last one is needed, plus some streaming setup which isn't very visible. 
 
 <img width="192" height="108" alt="image" src="https://github.com/user-attachments/assets/281c77c1-9225-4b0b-a566-1e8a9fd1152d" />
+
+VoctoGui starts.  because it is handy for testing, but not for production use in the simple default case.  
