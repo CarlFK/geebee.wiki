@@ -38,3 +38,7 @@ the little barrel jack:
 DC-IN Cable LIV2
 P/N:1417-00FP000
 VSO 2020/01/13
+
+7212 Dell Owner's Manual
+
+https://www.dell.com/support/manuals/en-us/latitude-12-7212-tablet/latitude_rugged_extreme_7212-om/product-overview
